@@ -24,5 +24,6 @@
 
     <modules>
         <module>part-01-transactional</module>
+        <module>part-02-rollback-rules</module>
     </modules>
 </project>
