@@ -1,0 +1,32 @@
+# Spring Boot, Properly
+
+Runnable tests behind every part of **Spring Boot, Properly**, an article series on how Spring Boot really behaves in production.
+
+Each article makes claims about Spring's behaviour: a transaction that never starts, a pool that deadlocks, a cache that never expires. Each folder here holds the small project that proves those claims with JUnit tests. If Spring changes the behaviour in a later release, the build fails and the article gets updated.
+
+- **Spring Boot** 4.2.0 (Spring Framework 7.1)
+- **Java** 21 and 25, both tested in CI
+- **Database** H2 in memory, so nothing to install
+
+## The parts
+
+| Part | Article | Code |
+|---|---|---|
+| 1 | Your @Transactional Is Being Ignored, and Nothing Will Tell You | [`part-01-transactional`](part-01-transactional) |
+
+More parts are added as each article is published.
+
+## Run it
+
+```bash
+git clone https://github.com/soundargit/spring-boot-properly.git
+cd spring-boot-properly
+mvn test                                  # every part
+mvn test -pl part-01-transactional        # one part
+```
+
+Each module's `application.properties` turns on the transaction logging the article describes, so the test output shows when the proxy starts a transaction, and when it doesn't.
+
+## Licence
+
+Apache License 2.0. See [LICENSE](LICENSE).
