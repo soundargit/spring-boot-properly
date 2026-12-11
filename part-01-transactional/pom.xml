@@ -11,7 +11,7 @@
     </parent>
 
     <artifactId>part-01-transactional</artifactId>
-    <name>Part 1: Your @Transactional Is Being Ignored</name>
+    <name>Part 1: Spring @Transactional Not Working?</name>
 
     <dependencies>
         <dependency>

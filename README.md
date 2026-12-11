@@ -12,8 +12,8 @@ Each article makes claims about Spring's behaviour: a transaction that never sta
 
 | Part | Article | Code |
 |---|---|---|
-| 1 | [Your @Transactional Is Being Ignored, and Nothing Will Tell You](https://medium.com/@contactsogi/your-transactional-is-being-ignored-and-nothing-will-tell-you-e94f9ac8d499) | [`part-01-transactional`](part-01-transactional) |
-| 2 | The Exception Was Thrown. The Data Was Saved Anyway. | [`part-02-rollback-rules`](part-02-rollback-rules) |
+| 1 | [Spring @Transactional Not Working? 5 Silent Reasons, Proven With Tests](https://medium.com/@contactsogi/your-transactional-is-being-ignored-and-nothing-will-tell-you-e94f9ac8d499) | [`part-01-transactional`](part-01-transactional) |
+| 2 | Spring @Transactional Not Rolling Back? 3 Exceptions That Commit Anyway | [`part-02-rollback-rules`](part-02-rollback-rules) |
 
 More parts are added as each article is published.
 

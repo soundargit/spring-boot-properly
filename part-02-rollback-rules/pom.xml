@@ -11,7 +11,7 @@
     </parent>
 
     <artifactId>part-02-rollback-rules</artifactId>
-    <name>Part 2: The Exception Was Thrown. The Data Was Saved Anyway.</name>
+    <name>Part 2: Spring @Transactional Not Rolling Back?</name>
 
     <dependencies>
         <dependency>
