@@ -25,9 +25,16 @@ class Jackson3DefaultsTest {
     }
 
     @Test
-    void bootsMapperKeepsDeclarationOrder() {
+    void setterBeansAreSortedAlphabetically() {
+        String out = json.writeValueAsString(Invoice.of("INV-7", 4200, "GBP"));
+        System.out.println("Boot 4, setter bean: " + out);
+        assertThat(out).isEqualTo("{\"currency\":\"GBP\",\"number\":\"INV-7\",\"total\":4200}");
+    }
+
+    @Test
+    void constructorPropertiesKeepDeclarationOrder() {
         String out = json.writeValueAsString(new Payment("PAY-1", 2500, "GBP", Status.SETTLED));
-        System.out.println("Boot 4 JsonMapper: " + out);
+        System.out.println("Boot 4, constructor properties: " + out);
         assertThat(out).isEqualTo("{\"reference\":\"PAY-1\",\"amount\":2500,\"currency\":\"GBP\",\"status\":\"Settled\"}");
     }
 

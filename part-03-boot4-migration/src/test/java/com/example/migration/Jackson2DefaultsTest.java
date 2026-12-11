@@ -22,6 +22,13 @@ class Jackson2DefaultsTest {
     }
 
     @Test
+    void setterBeansKeepDeclarationOrder() {
+        String out = json.writeValueAsString(Invoice.of("INV-7", 4200, "GBP"));
+        System.out.println("Jackson 2 defaults, setter bean: " + out);
+        assertThat(out).isEqualTo("{\"number\":\"INV-7\",\"total\":4200,\"currency\":\"GBP\"}");
+    }
+
+    @Test
     void nullForAPrimitiveBecomesZero() {
         Payment p = json.readValue("{\"reference\":\"PAY-1\",\"amount\":null}", Payment.class);
         assertThat(p.getAmount()).isZero();
