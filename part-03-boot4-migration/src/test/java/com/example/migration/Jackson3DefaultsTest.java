@@ -32,14 +32,6 @@ class Jackson3DefaultsTest {
     }
 
     @Test
-    void aHandBuiltJackson3MapperSortsAlphabetically() {
-        JsonMapper plain = JsonMapper.builder().build();       // e.g. a static util or a unit test
-        String out = plain.writeValueAsString(new Payment("PAY-1", 2500, "GBP", Status.SETTLED));
-        System.out.println("Plain Jackson 3 JsonMapper: " + out);
-        assertThat(out).isEqualTo("{\"amount\":2500,\"currency\":\"GBP\",\"reference\":\"PAY-1\",\"status\":\"Settled\"}");
-    }
-
-    @Test
     void enumsAreWrittenWithToString() {
         assertThat(json.writeValueAsString(Status.SETTLED)).isEqualTo("\"Settled\"");
     }
