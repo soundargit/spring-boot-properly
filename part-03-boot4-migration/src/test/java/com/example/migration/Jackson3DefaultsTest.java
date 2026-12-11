@@ -25,9 +25,17 @@ class Jackson3DefaultsTest {
     }
 
     @Test
-    void propertiesAreSortedAlphabetically() {
+    void bootsMapperKeepsDeclarationOrder() {
         String out = json.writeValueAsString(new Payment("PAY-1", 2500, "GBP", Status.SETTLED));
-        System.out.println("Jackson 3 defaults: " + out);
+        System.out.println("Boot 4 JsonMapper: " + out);
+        assertThat(out).isEqualTo("{\"reference\":\"PAY-1\",\"amount\":2500,\"currency\":\"GBP\",\"status\":\"Settled\"}");
+    }
+
+    @Test
+    void aHandBuiltJackson3MapperSortsAlphabetically() {
+        JsonMapper plain = JsonMapper.builder().build();       // e.g. a static util or a unit test
+        String out = plain.writeValueAsString(new Payment("PAY-1", 2500, "GBP", Status.SETTLED));
+        System.out.println("Plain Jackson 3 JsonMapper: " + out);
         assertThat(out).isEqualTo("{\"amount\":2500,\"currency\":\"GBP\",\"reference\":\"PAY-1\",\"status\":\"Settled\"}");
     }
 
