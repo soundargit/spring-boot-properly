@@ -25,8 +25,12 @@ public interface AuthorRepository extends JpaRepository<Author, Long> {
            order by a.name""")
     List<AuthorSummary> summaries();
 
-    // The trap: paging plus a fetched collection. Hibernate can't LIMIT rows of a join
-    // and still return whole collections, so it loads everything and pages in memory.
+    // Paging plus a fetched collection. Before Hibernate 7.4 this loaded every row and
+    // paged in memory (HHH90003004). Hibernate 7.4 pages the authors in a subquery instead.
     @EntityGraph(attributePaths = "books")
     Page<Author> findPageWithBooksBy(Pageable pageable);
+
+    @Query(value = "select a from Author a left join fetch a.books",
+           countQuery = "select count(a) from Author a")
+    Page<Author> findPageJoinFetch(Pageable pageable);
 }
