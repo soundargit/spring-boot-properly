@@ -26,5 +26,6 @@
         <module>part-01-transactional</module>
         <module>part-02-rollback-rules</module>
         <module>part-03-boot4-migration</module>
+        <module>part-04-n-plus-one</module>
     </modules>
 </project>
