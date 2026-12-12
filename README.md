@@ -15,6 +15,7 @@ Each article makes claims about Spring's behaviour: a transaction that never sta
 | 1 | [Spring @Transactional Not Working? 5 Silent Reasons, Proven With Tests](https://medium.com/@contactsogi/your-transactional-is-being-ignored-and-nothing-will-tell-you-e94f9ac8d499) | [`part-01-transactional`](part-01-transactional) |
 | 2 | [Spring @Transactional Not Rolling Back? 3 Exceptions That Commit Anyway](https://medium.com/@contactsogi/spring-transactional-not-rolling-back-3-exceptions-that-commit-anyway-fe4980d07747) | [`part-02-rollback-rules`](part-02-rollback-rules) |
 | 3 | Spring Boot 3 to 4 Migration: What Breaks First, and How to Fix It | [`part-03-boot4-migration`](part-03-boot4-migration) |
+| 4 | The N+1 Query Problem in Spring Boot: Catch It With One Test | [`part-04-n-plus-one`](part-04-n-plus-one) |
 
 More parts are added as each article is published.
 
