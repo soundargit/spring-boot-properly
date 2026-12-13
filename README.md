@@ -16,6 +16,7 @@ Each article makes claims about Spring's behaviour: a transaction that never sta
 | 2 | [Spring @Transactional Not Rolling Back? 3 Exceptions That Commit Anyway](https://medium.com/@contactsogi/spring-transactional-not-rolling-back-3-exceptions-that-commit-anyway-fe4980d07747) | [`part-02-rollback-rules`](part-02-rollback-rules) |
 | 3 | [Spring Boot 3 to 4 Migration: What Breaks First, and How to Fix It](https://medium.com/@contactsogi/spring-boot-3-to-4-migration-what-breaks-first-and-how-to-fix-it-31da613921dc) | [`part-03-boot4-migration`](part-03-boot4-migration) |
 | 4 | [The N+1 Query Problem in Spring Boot: Catch It With One Test](https://medium.com/@contactsogi/the-n-1-query-problem-in-spring-boot-catch-it-with-one-test-1f5d08fd163f) | [`part-04-n-plus-one`](part-04-n-plus-one) |
+| 5 | [How Spring Boot Auto-Configuration Really Works, and How to Debug It](https://medium.com/@contactsogi/how-spring-boot-auto-configuration-really-works-and-how-to-debug-it-2fdbacc33978) | [`part-05-auto-configuration`](part-05-auto-configuration), [`part-05-flyway-starter`](part-05-flyway-starter) |
 
 More parts are added as each article is published.
 
