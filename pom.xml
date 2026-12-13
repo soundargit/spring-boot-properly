@@ -28,5 +28,6 @@
         <module>part-03-boot4-migration</module>
         <module>part-04-n-plus-one</module>
         <module>part-05-auto-configuration</module>
+        <module>part-05-flyway-starter</module>
     </modules>
 </project>
