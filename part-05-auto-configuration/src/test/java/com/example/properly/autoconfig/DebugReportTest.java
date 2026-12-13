@@ -30,6 +30,11 @@ class DebugReportTest {
                     .contains("Positive matches:")
                     .contains("Negative matches:")
                     .contains("GreetingAutoConfiguration");
+
+            // A failed condition shows up under Negative matches. A missing module doesn't show up
+            // at all: flyway-core is on the classpath, but no Flyway auto-configuration was a candidate.
+            String report = out.substring(out.indexOf("CONDITIONS EVALUATION REPORT"));
+            assertThat(report).doesNotContainIgnoringCase("flyway");
         }
     }
 }
