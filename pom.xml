@@ -29,5 +29,6 @@
         <module>part-04-n-plus-one</module>
         <module>part-05-auto-configuration</module>
         <module>part-05-flyway-starter</module>
+        <module>part-06-validation</module>
     </modules>
 </project>
