@@ -17,6 +17,7 @@ Each article makes claims about Spring's behaviour: a transaction that never sta
 | 3 | [Spring Boot 3 to 4 Migration: What Breaks First, and How to Fix It](https://medium.com/@contactsogi/spring-boot-3-to-4-migration-what-breaks-first-and-how-to-fix-it-31da613921dc) | [`part-03-boot4-migration`](part-03-boot4-migration) |
 | 4 | [The N+1 Query Problem in Spring Boot: Catch It With One Test](https://medium.com/@contactsogi/the-n-1-query-problem-in-spring-boot-catch-it-with-one-test-1f5d08fd163f) | [`part-04-n-plus-one`](part-04-n-plus-one) |
 | 5 | [How Spring Boot Auto-Configuration Really Works, and How to Debug It](https://medium.com/@contactsogi/how-spring-boot-auto-configuration-really-works-and-how-to-debug-it-2fdbacc33978) | [`part-05-auto-configuration`](part-05-auto-configuration), [`part-05-flyway-starter`](part-05-flyway-starter) |
+| 6 | [Spring Boot Validation Errors Returning 500? Fix Them With ProblemDetail](https://medium.com/@contactsogi/spring-boot-validation-errors-returning-500-fix-them-with-problemdetail-216ddfe84da4) | [`part-06-validation`](part-06-validation) |
 
 More parts are added as each article is published.
 
