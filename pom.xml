@@ -30,5 +30,6 @@
         <module>part-05-auto-configuration</module>
         <module>part-05-flyway-starter</module>
         <module>part-06-validation</module>
+        <module>part-07-http-clients</module>
     </modules>
 </project>
