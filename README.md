@@ -19,6 +19,7 @@ Each article makes claims about Spring's behaviour: a transaction that never sta
 | 5 | [How Spring Boot Auto-Configuration Really Works, and How to Debug It](https://medium.com/@contactsogi/how-spring-boot-auto-configuration-really-works-and-how-to-debug-it-2fdbacc33978) | [`part-05-auto-configuration`](part-05-auto-configuration), [`part-05-flyway-starter`](part-05-flyway-starter) |
 | 6 | [Spring Boot Validation Errors Returning 500? Fix Them With ProblemDetail](https://medium.com/@contactsogi/spring-boot-validation-errors-returning-500-fix-them-with-problemdetail-216ddfe84da4) | [`part-06-validation`](part-06-validation) |
 | 7 | [RestTemplate Is Deprecated in Spring 7.1: What to Use Instead](https://medium.com/@contactsogi/resttemplate-is-deprecated-in-spring-7-1-what-to-use-instead-6502c72009c7) | [`part-07-http-clients`](part-07-http-clients) |
+| 8 | [Spring Boot LazyInitializationException: Fix It Without open-in-view](https://medium.com/@contactsogi/spring-boot-lazyinitializationexception-fix-it-without-open-in-view-b1b37995f71f) | [`part-08-open-in-view`](part-08-open-in-view) |
 
 More parts are added as each article is published.
 
