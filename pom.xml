@@ -32,5 +32,6 @@
         <module>part-06-validation</module>
         <module>part-07-http-clients</module>
         <module>part-08-open-in-view</module>
+        <module>part-09-connection-pool</module>
     </modules>
 </project>
