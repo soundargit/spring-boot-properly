@@ -21,6 +21,7 @@ Each article makes claims about Spring's behaviour: a transaction that never sta
 | 7 | [RestTemplate Is Deprecated in Spring 7.1: What to Use Instead](https://medium.com/@contactsogi/resttemplate-is-deprecated-in-spring-7-1-what-to-use-instead-6502c72009c7) | [`part-07-http-clients`](part-07-http-clients) |
 | 8 | [Spring Boot LazyInitializationException: Fix It Without open-in-view](https://medium.com/@contactsogi/spring-boot-lazyinitializationexception-fix-it-without-open-in-view-b1b37995f71f) | [`part-08-open-in-view`](part-08-open-in-view) |
 | 9 | [HikariCP Connection Is Not Available? 3 Causes in Spring Boot](https://medium.com/@contactsogi/hikaricp-connection-is-not-available-3-causes-in-spring-boot-854f748ced28) | [`part-09-connection-pool`](part-09-connection-pool) |
+| 10 | [Spring Boot @ConfigurationProperties vs @Value: Make Typos Fail at Startup](https://medium.com/@contactsogi/spring-boot-configurationproperties-vs-value-make-typos-fail-at-startup-4409b68dc775) | [`part-10-configuration-properties`](part-10-configuration-properties) |
 
 More parts are added as each article is published.
 
