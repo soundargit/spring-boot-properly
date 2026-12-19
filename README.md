@@ -22,6 +22,7 @@ Each article makes claims about Spring's behaviour: a transaction that never sta
 | 8 | [Spring Boot LazyInitializationException: Fix It Without open-in-view](https://medium.com/@contactsogi/spring-boot-lazyinitializationexception-fix-it-without-open-in-view-b1b37995f71f) | [`part-08-open-in-view`](part-08-open-in-view) |
 | 9 | [HikariCP Connection Is Not Available? 3 Causes in Spring Boot](https://medium.com/@contactsogi/hikaricp-connection-is-not-available-3-causes-in-spring-boot-854f748ced28) | [`part-09-connection-pool`](part-09-connection-pool) |
 | 10 | [Spring Boot @ConfigurationProperties vs @Value: Make Typos Fail at Startup](https://medium.com/@contactsogi/spring-boot-configurationproperties-vs-value-make-typos-fail-at-startup-4409b68dc775) | [`part-10-configuration-properties`](part-10-configuration-properties) |
+| 11 | [Spring Circular Dependency Error: Why Boot Refuses It and How to Fix It](https://medium.com/@contactsogi/spring-circular-dependency-error-why-boot-refuses-it-and-how-to-fix-it-28b24509daed) | [`part-11-circular-dependencies`](part-11-circular-dependencies) |
 
 More parts are added as each article is published.
 
