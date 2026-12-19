@@ -34,5 +34,6 @@
         <module>part-08-open-in-view</module>
         <module>part-09-connection-pool</module>
         <module>part-10-configuration-properties</module>
+        <module>part-11-circular-dependencies</module>
     </modules>
 </project>
