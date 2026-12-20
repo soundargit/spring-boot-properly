@@ -36,5 +36,6 @@
         <module>part-10-configuration-properties</module>
         <module>part-11-circular-dependencies</module>
         <module>part-12-async-scheduled</module>
+        <module>part-13-caching</module>
     </modules>
 </project>
