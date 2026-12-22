@@ -25,6 +25,7 @@ Each article makes claims about Spring's behaviour: a transaction that never sta
 | 11 | [Spring Circular Dependency Error: Why Boot Refuses It and How to Fix It](https://medium.com/@contactsogi/spring-circular-dependency-error-why-boot-refuses-it-and-how-to-fix-it-28b24509daed) | [`part-11-circular-dependencies`](part-11-circular-dependencies) |
 | 12 | [Spring @Async Losing Your Trace ID? And Why @Scheduled Runs on Every Pod](https://medium.com/@contactsogi/spring-async-losing-your-trace-id-and-why-scheduled-runs-on-every-pod-f51ce8b554d7) | [`part-12-async-scheduled`](part-12-async-scheduled) |
 | 13 | [Spring @Cacheable Pitfalls: The Cache That Never Expires](https://medium.com/@contactsogi/spring-cacheable-pitfalls-the-cache-that-never-expires-dfb90b02927e) | [`part-13-caching`](part-13-caching) |
+| 14 | [Spring 7 Has @Retryable Built In. Do You Still Need Resilience4j?](https://medium.com/@contactsogi/spring-7-has-retryable-built-in-do-you-still-need-resilience4j-a29da0368005) | [`part-14-resilience`](part-14-resilience) |
 
 More parts are added as each article is published.
 
