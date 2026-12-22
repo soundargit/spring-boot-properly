@@ -37,5 +37,6 @@
         <module>part-11-circular-dependencies</module>
         <module>part-12-async-scheduled</module>
         <module>part-13-caching</module>
+        <module>part-14-resilience</module>
     </modules>
 </project>

@@ -1,0 +1,21 @@
+package com.example.properly.resilience.onelayer;
+
+import java.util.concurrent.atomic.AtomicInteger;
+import org.springframework.stereotype.Component;
+
+/** Layer 2: picks the provider and maps errors. No retry: the client already retries. */
+@Component
+public class PaymentGateway {
+
+    private final PaymentApi api;
+    private final AtomicInteger attempts = new AtomicInteger();
+
+    public PaymentGateway(PaymentApi api) { this.api = api; }
+
+    public String pay(String orderId) {
+        attempts.incrementAndGet();
+        return api.charge(orderId);
+    }
+
+    public int attempts() { return attempts.get(); }
+}
