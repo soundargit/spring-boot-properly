@@ -26,6 +26,7 @@ Each article makes claims about Spring's behaviour: a transaction that never sta
 | 12 | [Spring @Async Losing Your Trace ID? And Why @Scheduled Runs on Every Pod](https://medium.com/@contactsogi/spring-async-losing-your-trace-id-and-why-scheduled-runs-on-every-pod-f51ce8b554d7) | [`part-12-async-scheduled`](part-12-async-scheduled) |
 | 13 | [Spring @Cacheable Pitfalls: The Cache That Never Expires](https://medium.com/@contactsogi/spring-cacheable-pitfalls-the-cache-that-never-expires-dfb90b02927e) | [`part-13-caching`](part-13-caching) |
 | 14 | [Spring 7 Has @Retryable Built In. Do You Still Need Resilience4j?](https://medium.com/@contactsogi/spring-7-has-retryable-built-in-do-you-still-need-resilience4j-a29da0368005) | [`part-14-resilience`](part-14-resilience) |
+| 15 | [API Versioning in Spring Boot 4: The Built-In Way, and 4 Traps](https://medium.com/@contactsogi/api-versioning-in-spring-boot-4-the-built-in-way-and-4-traps-37becf8ff807) | [`part-15-api-versioning`](part-15-api-versioning) |
 
 More parts are added as each article is published.
 
