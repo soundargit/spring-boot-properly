@@ -27,6 +27,7 @@ Each article makes claims about Spring's behaviour: a transaction that never sta
 | 13 | [Spring @Cacheable Pitfalls: The Cache That Never Expires](https://medium.com/@contactsogi/spring-cacheable-pitfalls-the-cache-that-never-expires-dfb90b02927e) | [`part-13-caching`](part-13-caching) |
 | 14 | [Spring 7 Has @Retryable Built In. Do You Still Need Resilience4j?](https://medium.com/@contactsogi/spring-7-has-retryable-built-in-do-you-still-need-resilience4j-a29da0368005) | [`part-14-resilience`](part-14-resilience) |
 | 15 | [API Versioning in Spring Boot 4: The Built-In Way, and 4 Traps](https://medium.com/@contactsogi/api-versioning-in-spring-boot-4-the-built-in-way-and-4-traps-37becf8ff807) | [`part-15-api-versioning`](part-15-api-versioning) |
+| 16 | [Spring @TransactionalEventListener: Why Your Events Get Lost](https://medium.com/@contactsogi/spring-transactionaleventlistener-why-your-events-get-lost-9dcee61ba4f5) | [`part-16-events`](part-16-events), [`part-16-modulith`](part-16-modulith) |
 
 More parts are added as each article is published.
 
