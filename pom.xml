@@ -38,5 +38,6 @@
         <module>part-12-async-scheduled</module>
         <module>part-13-caching</module>
         <module>part-14-resilience</module>
+        <module>part-15-api-versioning</module>
     </modules>
 </project>
