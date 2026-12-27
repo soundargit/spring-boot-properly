@@ -42,5 +42,6 @@
         <module>part-16-events</module>
         <module>part-16-modulith</module>
         <module>part-17-optimistic-locking</module>
+        <module>part-18-pagination</module>
     </modules>
 </project>
