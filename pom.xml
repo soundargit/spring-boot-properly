@@ -41,5 +41,6 @@
         <module>part-15-api-versioning</module>
         <module>part-16-events</module>
         <module>part-16-modulith</module>
+        <module>part-17-optimistic-locking</module>
     </modules>
 </project>
