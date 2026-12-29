@@ -31,6 +31,7 @@ Each article makes claims about Spring's behaviour: a transaction that never sta
 | 17 | [Spring JPA Optimistic Locking: Why the @Version Column Isn't Enough](https://medium.com/@contactsogi/spring-jpa-optimistic-locking-why-the-version-column-isnt-enough-1e1dadfafb4c) | [`part-17-optimistic-locking`](part-17-optimistic-locking) |
 | 18 | [Spring Data Pagination Slow on Deep Pages? Keyset Has a Catch Too](https://medium.com/@contactsogi/spring-data-pagination-slow-on-deep-pages-keyset-has-a-catch-too-0f2af09bc732) | [`part-18-pagination`](part-18-pagination) |
 | 19 | [Spring Security 7 Filter Chain Explained: One Request, Every Filter](https://medium.com/@contactsogi/spring-security-7-filter-chain-explained-one-request-every-filter-33e3bea7f86d) | [`part-19-security-filter-chain`](part-19-security-filter-chain) |
+| 20 | [JWT Validation in Spring Boot: The Checks Most Tutorials Skip](https://medium.com/@contactsogi/jwt-validation-in-spring-boot-the-checks-most-tutorials-skip-efd1747938a4) | [`part-20-jwt-resource-server`](part-20-jwt-resource-server) |
 
 More parts are added as each article is published.
 
