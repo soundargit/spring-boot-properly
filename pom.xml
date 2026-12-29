@@ -44,5 +44,6 @@
         <module>part-17-optimistic-locking</module>
         <module>part-18-pagination</module>
         <module>part-19-security-filter-chain</module>
+        <module>part-20-jwt-resource-server</module>
     </modules>
 </project>
