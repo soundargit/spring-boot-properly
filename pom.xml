@@ -45,5 +45,6 @@
         <module>part-18-pagination</module>
         <module>part-19-security-filter-chain</module>
         <module>part-20-jwt-resource-server</module>
+        <module>part-21-test-context-cache</module>
     </modules>
 </project>
