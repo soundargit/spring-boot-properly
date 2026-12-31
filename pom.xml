@@ -46,5 +46,6 @@
         <module>part-19-security-filter-chain</module>
         <module>part-20-jwt-resource-server</module>
         <module>part-21-test-context-cache</module>
+        <module>part-22-probes-shutdown</module>
     </modules>
 </project>
