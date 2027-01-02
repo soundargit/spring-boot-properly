@@ -34,6 +34,7 @@ Each article makes claims about Spring's behaviour: a transaction that never sta
 | 20 | [JWT Validation in Spring Boot: The Checks Most Tutorials Skip](https://medium.com/@contactsogi/jwt-validation-in-spring-boot-the-checks-most-tutorials-skip-efd1747938a4) | [`part-20-jwt-resource-server`](part-20-jwt-resource-server) |
 | 21 | [Why Your Spring Boot Tests Are Slow: The Context Cache Explained](https://medium.com/@contactsogi/why-your-spring-boot-tests-are-slow-the-context-cache-explained-1a1a8a0a5023) | [`part-21-test-context-cache`](part-21-test-context-cache) |
 | 22 | [Spring Boot Liveness vs Readiness: The Probe That Restarts Every Pod](https://medium.com/@contactsogi/spring-boot-liveness-vs-readiness-the-probe-that-restarts-every-pod-c8ee64155250) | [`part-22-probes-shutdown`](part-22-probes-shutdown) |
+| 23 | [Spring Boot 4 Observability: Why 9 in 10 Traces Never Arrive](https://medium.com/@contactsogi/spring-boot-4-observability-why-9-in-10-traces-never-arrive-e0de6407ca31) | [`part-23-observability`](part-23-observability) |
 
 More parts are added as each article is published.
 
