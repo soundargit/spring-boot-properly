@@ -47,5 +47,6 @@
         <module>part-20-jwt-resource-server</module>
         <module>part-21-test-context-cache</module>
         <module>part-22-probes-shutdown</module>
+        <module>part-23-observability</module>
     </modules>
 </project>
